@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Banner" width="100%" />
+
 </div>
 
 <div align="center">
@@ -7,7 +7,7 @@
 # Hi there, I'm Shehzad Khalid <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="Waving Hand" />
 
 <a href="https://shehzadkhalid.vercel.app/" target="_blank">
-  <img src="https://cdn.simpleicons.org/vercel/white" width="30" height="30" alt="Portfolio" />
+  <img src="https://cdn.simpleicons.org/vercel/ffffff" width="30" height="30" alt="Portfolio" />
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="mailto:shehzadkhalid04@gmail.com">
@@ -45,7 +45,7 @@ I build reliable, maintainable web applications and APIs with a focus on develop
     <img src="https://cdn.simpleicons.org/react" width="50" height="50" alt="React" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://nextjs.org/" target="_blank">
-    <img src="https://cdn.simpleicons.org/nextdotjs/white" width="50" height="50" alt="Next.js" />
+    <img src="https://cdn.simpleicons.org/nextdotjs/ffffff" width="50" height="50" alt="Next.js" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://nodejs.org" target="_blank">
     <img src="https://cdn.simpleicons.org/nodedotjs" width="50" height="50" alt="Node.js" />
@@ -86,7 +86,7 @@ I build reliable, maintainable web applications and APIs with a focus on develop
     <img src="https://cdn.simpleicons.org/gmail/D14836" width="45" height="45" alt="Gmail" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://shehzadkhalid.vercel.app/">
-    <img src="https://cdn.simpleicons.org/vercel/white" width="45" height="45" alt="Portfolio" />
+    <img src="https://cdn.simpleicons.org/vercel/ffffff" width="45" height="45" alt="Portfolio" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/shehzadbaloch/">
     <img src="https://cdn.simpleicons.org/linkedin" width="45" height="45" alt="LinkedIn" />
